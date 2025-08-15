@@ -2,6 +2,9 @@
 export default defineNuxtConfig({
   devtools: { enabled: true },
 
+  // Modules
+  modules: ['@pinia/nuxt'],
+
   // CSS フレームワーク
   css: ['~/assets/css/main.css'],
 
